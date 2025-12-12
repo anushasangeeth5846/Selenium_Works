@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="Testpkg.Swaglogintest">
+        <methods>
+          <include name="setup"/>
+          <include name="loginvalidation"/>
+          <include name="logincheck"/>
+          <include name="objmethod"/>
+        </methods>
+      </class> <!-- Testpkg.Swaglogintest -->
+      <class name="Testpkg.Cartpagetest">
+        <methods>
+          <include name="setup"/>
+          <include name="screenshots"/>
+          <include name="setvalue"/>
+          <include name="objmethod"/>
+        </methods>
+      </class> <!-- Testpkg.Cartpagetest -->
+      <class name="Testpkg.Homepagetest">
+        <methods>
+          <include name="setup"/>
+          <include name="checktest"/>
+          <include name="validation"/>
+          <include name="carttest"/>
+          <include name="dropdowntest"/>
+          <include name="objmethod"/>
+        </methods>
+      </class> <!-- Testpkg.Homepagetest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
